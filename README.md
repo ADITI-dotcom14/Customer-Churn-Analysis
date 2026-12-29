@@ -102,6 +102,10 @@ Based on the observed patterns, the following actions could help improve custome
 An interactive Power BI dashboard was developed to present key performance indicators and customer churn patterns.
 
 **Dashboard Preview:**
+<img width="1442" height="826" alt="Dashboard" src="https://github.com/user-attachments/assets/e888201c-6ce7-4eb0-8100-91c9751e3523" />
+<img width="1458" height="827" alt="Photo2" src="https://github.com/user-attachments/assets/b8bf75bd-acb4-4da9-a66d-cd94dc0d4603" />
+<img width="1447" height="827" alt="Photo1" src="https://github.com/user-attachments/assets/69b9feca-8386-4c48-a0af-f416fa959b69" />
+
 
 
 ## Project Files
